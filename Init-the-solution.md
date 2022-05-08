@@ -1,3 +1,4 @@
-## Create the database
+## Setup your environment
+`init_environment.bat`
 
-`dotnet tool install --global dotnet-ef`
+## Create the database
